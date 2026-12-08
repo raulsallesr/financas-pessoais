@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-01",
+  "atualizado_em": "2026-12-08",
   "registros": [
     {
       "indicador": "Câmbio",
@@ -288,6 +288,17 @@
       "num_respondentes": 120
     },
     {
+      "indicador": "Câmbio",
+      "referencia": "2026",
+      "data_coleta": "2026-12-04",
+      "mediana": 5.6,
+      "media": 5.5939,
+      "minimo": 5.0755,
+      "maximo": 6.0,
+      "desvio_padrao": 0.1649,
+      "num_respondentes": 117
+    },
+    {
       "indicador": "Dívida líquida do setor público",
       "referencia": "2026",
       "data_coleta": "2026-05-15",
@@ -574,6 +585,17 @@
       "num_respondentes": 57
     },
     {
+      "indicador": "Dívida líquida do setor público",
+      "referencia": "2026",
+      "data_coleta": "2026-12-04",
+      "mediana": 70.2,
+      "media": 70.3753,
+      "minimo": 68.3,
+      "maximo": 73.9,
+      "desvio_padrao": 0.8716,
+      "num_respondentes": 54
+    },
+    {
       "indicador": "IGP-M",
       "referencia": "2026",
       "data_coleta": "2026-05-15",
@@ -857,6 +879,17 @@
       "minimo": 5.7439,
       "maximo": 7.7525,
       "desvio_padrao": 0.3554,
+      "num_respondentes": 65
+    },
+    {
+      "indicador": "IGP-M",
+      "referencia": "2026",
+      "data_coleta": "2026-12-04",
+      "mediana": 6.7748,
+      "media": 6.7794,
+      "minimo": 5.153,
+      "maximo": 7.7525,
+      "desvio_padrao": 0.3668,
       "num_respondentes": 65
     },
     {
@@ -1146,6 +1179,17 @@
       "num_respondentes": 147
     },
     {
+      "indicador": "IPCA",
+      "referencia": "2026",
+      "data_coleta": "2026-12-04",
+      "mediana": 5.1822,
+      "media": 5.172,
+      "minimo": 4.7481,
+      "maximo": 5.5064,
+      "desvio_padrao": 0.1342,
+      "num_respondentes": 143
+    },
+    {
       "indicador": "PIB Total",
       "referencia": "2026",
       "data_coleta": "2026-05-15",
@@ -1432,6 +1476,17 @@
       "num_respondentes": 116
     },
     {
+      "indicador": "PIB Total",
+      "referencia": "2026",
+      "data_coleta": "2026-12-04",
+      "mediana": 1.7,
+      "media": 1.7189,
+      "minimo": 1.48,
+      "maximo": 2.2466,
+      "desvio_padrao": 0.1158,
+      "num_respondentes": 114
+    },
+    {
       "indicador": "Selic",
       "referencia": "R5/2026",
       "data_coleta": "2026-05-15",
@@ -1716,6 +1771,17 @@
       "maximo": 13.75,
       "desvio_padrao": 0.0293,
       "num_respondentes": 144
+    },
+    {
+      "indicador": "Selic",
+      "referencia": "R8/2026",
+      "data_coleta": "2026-12-04",
+      "mediana": 13.75,
+      "media": 13.7482,
+      "minimo": 13.5,
+      "maximo": 13.75,
+      "desvio_padrao": 0.0209,
+      "num_respondentes": 142
     }
   ]
 }
