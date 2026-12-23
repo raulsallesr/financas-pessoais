@@ -1,58 +1,8 @@
 {
-  "atualizado_em": "2026-12-22",
+  "atualizado_em": "2026-12-23",
   "fonte": "https://www.tesourotransparente.gov.br/ckan/dataset/taxas-dos-titulos-ofertados-pelo-tesouro-direto",
   "licenca": "ODbL 1.0",
   "registros": [
-    {
-      "data_referencia": "2026-10-16",
-      "tipo_titulo": "Tesouro Prefixado",
-      "vencimento": "2027-01-01",
-      "taxa_compra": 13.41,
-      "taxa_venda": 13.53,
-      "pu_compra": 974.85,
-      "pu_venda": 974.15,
-      "fonte": "Tesouro Transparente"
-    },
-    {
-      "data_referencia": "2026-10-16",
-      "tipo_titulo": "Tesouro Prefixado",
-      "vencimento": "2028-01-01",
-      "taxa_compra": 12.93,
-      "taxa_venda": 13.05,
-      "pu_compra": 864.39,
-      "pu_venda": 862.87,
-      "fonte": "Tesouro Transparente"
-    },
-    {
-      "data_referencia": "2026-10-16",
-      "tipo_titulo": "Tesouro Prefixado",
-      "vencimento": "2029-01-01",
-      "taxa_compra": 12.79,
-      "taxa_venda": 12.91,
-      "pu_compra": 768.98,
-      "pu_venda": 766.83,
-      "fonte": "Tesouro Transparente"
-    },
-    {
-      "data_referencia": "2026-10-16",
-      "tipo_titulo": "Tesouro Prefixado",
-      "vencimento": "2031-01-01",
-      "taxa_compra": 12.87,
-      "taxa_venda": 12.99,
-      "pu_compra": 603.55,
-      "pu_venda": 600.59,
-      "fonte": "Tesouro Transparente"
-    },
-    {
-      "data_referencia": "2026-10-16",
-      "tipo_titulo": "Tesouro Prefixado",
-      "vencimento": "2032-01-01",
-      "taxa_compra": 12.95,
-      "taxa_venda": 13.07,
-      "pu_compra": 532.77,
-      "pu_venda": 529.6,
-      "fonte": "Tesouro Transparente"
-    },
     {
       "data_referencia": "2026-10-19",
       "tipo_titulo": "Tesouro Prefixado",
@@ -2251,6 +2201,56 @@
       "taxa_venda": 14.1,
       "pu_compra": 520.09,
       "pu_venda": 517.09,
+      "fonte": "Tesouro Transparente"
+    },
+    {
+      "data_referencia": "2026-12-22",
+      "tipo_titulo": "Tesouro Prefixado",
+      "vencimento": "2027-01-01",
+      "taxa_compra": 13.51,
+      "taxa_venda": 13.63,
+      "pu_compra": 996.98,
+      "pu_venda": 996.45,
+      "fonte": "Tesouro Transparente"
+    },
+    {
+      "data_referencia": "2026-12-22",
+      "tipo_titulo": "Tesouro Prefixado",
+      "vencimento": "2028-01-01",
+      "taxa_compra": 13.56,
+      "taxa_venda": 13.68,
+      "pu_compra": 878.37,
+      "pu_venda": 876.98,
+      "fonte": "Tesouro Transparente"
+    },
+    {
+      "data_referencia": "2026-12-22",
+      "tipo_titulo": "Tesouro Prefixado",
+      "vencimento": "2029-01-01",
+      "taxa_compra": 13.55,
+      "taxa_venda": 13.67,
+      "pu_compra": 775.18,
+      "pu_venda": 773.15,
+      "fonte": "Tesouro Transparente"
+    },
+    {
+      "data_referencia": "2026-12-22",
+      "tipo_titulo": "Tesouro Prefixado",
+      "vencimento": "2031-01-01",
+      "taxa_compra": 13.8,
+      "taxa_venda": 13.92,
+      "pu_compra": 596.86,
+      "pu_venda": 594.05,
+      "fonte": "Tesouro Transparente"
+    },
+    {
+      "data_referencia": "2026-12-22",
+      "tipo_titulo": "Tesouro Prefixado",
+      "vencimento": "2032-01-01",
+      "taxa_compra": 13.91,
+      "taxa_venda": 14.03,
+      "pu_compra": 521.96,
+      "pu_venda": 518.95,
       "fonte": "Tesouro Transparente"
     }
   ]
